@@ -10,7 +10,9 @@
   "scripts": {
     "lint": "eslint src/ test/",
     "prepublishOnly": "git diff-index --quiet --cached HEAD -- && npm run lint && npm run test",
-    "test": "jest"
+    "test": "jest",
+    "prepare": "yarn run snyk-protect",
+    "snyk-protect": "snyk-protect"
   },
   "repository": {
     "type": "git",
@@ -30,13 +32,14 @@
   },
   "homepage": "https://github.com/fengari-lua/fengari#readme",
   "devDependencies": {
-    "eslint": "^5.15.1",
-    "jest": "^24.5.0"
+    "eslint": "^9.0.0",
+    "jest": "^30.0.0"
   },
   "dependencies": {
     "readline-sync": "^1.4.9",
     "sprintf-js": "^1.1.2",
-    "tmp": "^0.0.33"
+    "tmp": "^0.2.4",
+    "@snyk/protect": "latest"
   },
   "sideEffects": false,
   "eslintConfig": {
@@ -87,5 +90,6 @@
         }
       }
     ]
-  }
+  },
+  "snyk": true
 }
