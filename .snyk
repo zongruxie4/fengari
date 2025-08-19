@@ -6,31 +6,45 @@ patch:
   SNYK-JS-LODASH-567746:
     - jest > jest-cli > @jest/core > @jest/reporters > istanbul-api > async > lodash:
         patched: '2025-07-26T15:01:09.374Z'
+        master
+        patched: '2025-08-08T15:33:34.609Z'
+        snyk-fix-6760f732d4ff497b4f2bb704eb0f322fsnyk-fix-6760f732d4ff497b4f2bb704eb0f322f
         id: SNYK-JS-LODASH-567746
         path: >-
           jest > jest-cli > @jest/core > @jest/reporters > istanbul-api > async
           > lodash
     - jest > jest-cli > @jest/core > @jest/reporters > @jest/environment > @jest/transform > @babel/core > lodash:
         patched: '2025-07-26T15:01:09.374Z'
+        master
+        patched: '2025-08-08T15:33:34.609Z'
+        snyk-fix-6760f732d4ff497b4f2bb704eb0f322f
         id: SNYK-JS-LODASH-567746
         path: >-
           jest > jest-cli > @jest/core > @jest/reporters > @jest/environment >
           @jest/transform > @babel/core > lodash
     - jest > jest-cli > @jest/core > @jest/reporters > @jest/environment > @jest/transform > @babel/core > @babel/generator > lodash:
         patched: '2025-07-26T15:01:09.374Z'
+        master
+        patched: '2025-08-08T15:33:34.609Z'
+        snyk-fix-6760f732d4ff497b4f2bb704eb0f322f
         id: SNYK-JS-LODASH-567746
         path: >-
           jest > jest-cli > @jest/core > @jest/reporters > @jest/environment >
           @jest/transform > @babel/core > @babel/generator > lodash
     - jest > jest-cli > @jest/core > @jest/reporters > @jest/environment > @jest/transform > @babel/core > @babel/helpers > @babel/traverse > lodash:
         patched: '2025-07-26T15:01:09.374Z'
+        master
+        patched: '2025-08-08T15:33:34.609Z'
+        snyk-fix-6760f732d4ff497b4f2bb704eb0f322f
         id: SNYK-JS-LODASH-567746
         path: >-
           jest > jest-cli > @jest/core > @jest/reporters > @jest/environment >
           @jest/transform > @babel/core > @babel/helpers > @babel/traverse >
           lodash
     - jest > jest-cli > @jest/core > @jest/reporters > jest-runtime > jest-config > jest-environment-jsdom > jsdom > request-promise-native > request-promise-core > lodash:
-        patched: '2025-07-26T15:01:09.374Z'
+        patched: '2025-07-26T15:01:09.374Z'master                           
+        patched: '2025-08-08T15:33:34.609Z'
+        snyk-fix-6760f732d4ff497b4f2bb704eb0f322f
         id: SNYK-JS-LODASH-567746
         path: >-
           jest > jest-cli > @jest/core > @jest/reporters > jest-runtime >

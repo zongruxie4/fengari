@@ -39,6 +39,9 @@
     "readline-sync": "^1.4.9",
     "sprintf-js": "^1.1.2",
     "tmp": "^0.0.33",
+     master
+    "tmp": "^0.2.4",
+     snyk-fix-6760f732d4ff497b4f2bb704eb0f322f
     "@snyk/protect": "latest"
   },
   "sideEffects": false,
